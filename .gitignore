@@ -1,0 +1,28 @@
+﻿# Node / Frontend
+node_modules/
+dist/
+coverage/
+.vite/
+.npm/
+
+# Real env
+.env
+.env.*
+
+# Keep examples
+!.env.example
+!*.example
+!*.example.*
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
